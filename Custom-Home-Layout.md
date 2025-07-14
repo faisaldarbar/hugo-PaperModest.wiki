@@ -1,6 +1,6 @@
 # 🏠 Custom Home Layout (`customhome`)
 
-PaperModest introduces a new layout option called `customhome` that allows you to create a clean, post-free landing page.
+PaperModest introduces a new layout option called `customhome` that allows you to create a clean, post-free landing page and don't like the available plug and play layout options.
 
 ## Why?
 
